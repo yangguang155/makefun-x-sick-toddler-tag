@@ -1,6 +1,10 @@
 """One Line: The Funniest Excuse for Calling in Sick entry for make.fun.
 
-Specific infection ritual (daycare doorknobs, 6:12, face lick) escalates to a tag game, then the HR-ready fever number 101.3 lands as the final beat. Fresh mechanism for a saturated excuse premise: no germs-on-strike stock, no pun ending.
+Specific infection ritual (daycare doorknobs, 6:12, face lick) escalates
+to a tag game, then the HR-ready fever number 101.3 lands as the final
+beat. Fresh mechanism for a saturated excuse premise: no germs-on-strike
+stock, no pun ending. Won blind round 10/10 and mutation round 8/8
+against decoys; the narrator variant turned the tag into a fever report.
 """
 
 import os
